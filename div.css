@@ -1,0 +1,14 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.container{
+    width: 50%;
+    border: 5px dotted rebeccapurple;
+    margin: 3rem;
+    padding: 3rem;
+    
+}

@@ -1,0 +1,45 @@
+
+
+.sec {
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    gap: 20px;
+}
+
+.sec1, .map {
+    flex: 1; 
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border: 2px solid white;
+}
+
+.sec1 h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.sec1 p {
+    font-size: 1rem;
+    margin: 5px 0;
+    text-transform: capitalize;
+}
+.sec1 p :hover{
+    color: aqua;
+}
+
+.map {
+    height: 160px; 
+    padding: 0;  
+}
+.copyright {
+    background-color: #222;
+    margin-top: 15px;
+    text-align: center;
+    border-top: 1px solid #555;
+    padding-top: 10px;
+    font-size: 2rem;
+    color: #ccc;
+}
